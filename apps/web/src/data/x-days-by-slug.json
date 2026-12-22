@@ -1,10 +1,10 @@
 {
   "0w9": {
-    "generated_at": "2026-12-22T01:17:53.706Z",
+    "generated_at": "2026-12-22T21:52:13.300Z",
     "user_id": "1485246676071768068",
     "handle": "lennardeth",
     "bucketed_tz": "America/Los_Angeles",
-    "last_tweet_id": "2135129478313738696",
+    "last_tweet_id": "2135433851933728830",
     "days": [
       {
         "date": "2024-11-30",
@@ -1365,6 +1365,10 @@
       {
         "date": "2026-12-21",
         "count": 8
+      },
+      {
+        "date": "2026-12-22",
+        "count": 2
       }
     ]
   },
@@ -1786,11 +1790,11 @@
     ]
   },
   "aniqatc": {
-    "generated_at": "2026-12-22T16:38:08.931Z",
+    "generated_at": "2026-12-22T21:52:12.965Z",
     "user_id": "2107481081242865664",
     "handle": "aniqatc",
     "bucketed_tz": "America/Los_Angeles",
-    "last_tweet_id": "2135386278124281907",
+    "last_tweet_id": "2135489187189055818",
     "days": [
       {
         "date": "2026-10-06",
@@ -2026,16 +2030,16 @@
       },
       {
         "date": "2026-12-22",
-        "count": 1
+        "count": 2
       }
     ]
   },
   "anish": {
-    "generated_at": "2026-12-17T23:31:31.840Z",
+    "generated_at": "2026-12-22T21:52:13.077Z",
     "user_id": "814656123055775744",
     "handle": "anishthite",
     "bucketed_tz": "America/Los_Angeles",
-    "last_tweet_id": "2133696170136613203",
+    "last_tweet_id": "2135476288211308574",
     "days": [
       {
         "date": "2023-12-31",
@@ -4651,6 +4655,10 @@
       },
       {
         "date": "2026-12-17",
+        "count": 1
+      },
+      {
+        "date": "2026-12-22",
         "count": 1
       }
     ]
