@@ -1,10 +1,10 @@
 {
   "0w9": {
-    "generated_at": "2026-12-31T18:35:55.817Z",
+    "generated_at": "2027-01-01T00:16:58.364Z",
     "user_id": "1485246676071768068",
     "handle": "lennardeth",
     "bucketed_tz": "America/Los_Angeles",
-    "last_tweet_id": "2138701123926258038",
+    "last_tweet_id": "2138773267037278540",
     "days": [
       {
         "date": "2024-11-30",
@@ -1404,7 +1404,7 @@
       },
       {
         "date": "2026-12-31",
-        "count": 4
+        "count": 7
       }
     ]
   },
@@ -2111,11 +2111,11 @@
     ]
   },
   "anish": {
-    "generated_at": "2026-12-23T22:48:40.663Z",
+    "generated_at": "2027-01-01T00:16:58.198Z",
     "user_id": "814656123055775744",
     "handle": "anishthite",
     "bucketed_tz": "America/Los_Angeles",
-    "last_tweet_id": "2135802251176300576",
+    "last_tweet_id": "2138722803339640957",
     "days": [
       {
         "date": "2023-12-31",
@@ -4739,6 +4739,10 @@
       },
       {
         "date": "2026-12-23",
+        "count": 1
+      },
+      {
+        "date": "2026-12-31",
         "count": 1
       }
     ]
